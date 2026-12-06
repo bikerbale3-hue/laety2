@@ -726,3 +726,22 @@ audio {
 .parle-moi-button:hover .button-arrow {
     transform: translate(3px, -3px);
 }
+.heart-link {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #111725;
+    color: #f17b96;
+    border: 1px solid #e65b78;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.heart-link:hover {
+    background: #e65b78;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #e65b7840;
+}

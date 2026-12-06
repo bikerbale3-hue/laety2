@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dans ma tête ❤️</title>
+
+    <style>
+        /* =========================
+           STYLE GENERAL
+        ========================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080b14;
+            color: #e8eaf0;
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 15px 50px;
+        }
+
+        header h1 {
+            font-size: clamp(35px, 7vw, 55px);
+            color: #ffffff;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        header h1 span {
+            color: #e65b78;
+        }
+
+        header p {
+            color: #9299aa;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .line {
+            width: 65px;
+            height: 3px;
+            background: #e65b78;
+            margin: 25px auto;
+            border-radius: 10px;
+        }
+
+        /* =========================
+           PARAGRAPHES
+        ========================== */
+
+        .thought {
+            background: #111725;
+            border: 1px solid #252d3d;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: 0.3s;
+        }
+
+        .thought:hover {
+            border-color: #a64260;
+            transform: translateY(-3px);
+        }
+
+        .thought h2 {
+            color: #e87891;
+            font-size: 21px;
+            margin-bottom: 20px;
+        }
+
+        .thought p {
+            color: #c0c5d1;
+            font-size: 16px;
+            line-height: 1.9;
+            white-space: pre-line;
+            margin-bottom: 25px;
+        }
+
+        /* =========================
+           BOUTON
+        ========================== */
+
+        .love-btn {
+            display: inline-block;
+            background: transparent;
+            color: #f17b96;
+            border: 1px solid #e65b78;
+            padding: 12px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .love-btn:hover {
+            background: #e65b78;
+            color: white;
+            box-shadow: 0 0 20px #e65b7840;
+        }
+
+        /* =========================
+           MESSAGE DU BOUTON
+        ========================== */
+
+        .response {
+            display: none;
+            color: #f19aaf;
+            font-style: italic;
+            font-size: 14px;
+            margin-top: 18px;
+            line-height: 1.6;
+            animation: appear 0.5s ease;
+        }
+
+        .response.show {
+            display: block;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+            text-align: center;
+            padding: 45px 10px;
+            color: #737c90;
+            font-size: 13px;
+        }
+
+        footer span {
+            color: #e65b78;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 15px 12px;
+            }
+
+            header {
+                padding: 45px 10px 35px;
+            }
+
+            .thought {
+                padding: 22px 18px;
+            }
+
+            .thought h2 {
+                font-size: 19px;
+            }
+
+            .thought p {
+                font-size: 15px;
+            }
+
+            .love-btn {
+                width: 100%;
+            }
+        }
+
+        .back-btn {
+    display: inline-block;
+    color: #f17b96;
+    text-decoration: none;
+    border: 1px solid #e65b78;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s ease;
+    margin: 10px 0 20px;
+}
+
+.back-btn:hover {
+    background: #e65b78;
+    color: white;
+    transform: translateX(-4px);
+}
+
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn">
+    ← Retour à l'accueil
+</a>
+    <div class="container">
+
+        <!-- ENTETE -->
+
+        <header>
+            <h1>DANS MA <span>TÊTE.</span></h1>
+
+            <p>
+                Quelques pensées, quelques souvenirs,
+                quelques vérités que je garde en moi...
+            </p>
+
+            <div class="line"></div>
+
+            <p>Bienvenue dans mon petit univers.</p>
+        </header>
+
+
+        <!-- PREMIER PARAGRAPHE -->
+
+        <section class="thought">
+
+            <h2>06/12/2026</h2>
+
+            <p>
+                je viens de te dire qu revoir et c comme si ma vie s'envolait aussi. c deja trop dur...mais cette fois j'agis pour mon bien.
+            </p>
+
+            <button class="love-btn" onclick="showMessage(this)">
+                Je veux sortir avec toi ❤️
+            </button>
+
+            <div class="response">
+                Certaines invitations méritent une réponse particulière... ❤️
+            </div>
+
+        </section>
+
+
+        <!-- DEUXIEME PARAGRAPHE -->
+
+        <section class="thought">
+
+            <h2>07/12/2026</h2>
+
+            <p>
+                
+                
+            </p>
+
+            <button class="love-btn" onclick="showMessage(this)">
+                Je veux sortir avec toi ❤️
+            </button>
+
+            <div class="response">
+                Peut-être qu'une belle histoire commence par quelques mots...
+            </div>
+
+        </section>
+
+
+        <!-- TROISIEME PARAGRAPHE -->
+
+        <section class="thought">
+
+            <h2>08/12/2026</h2>
+
+            <p>
+                
+            </p>
+
+            <button class="love-btn" onclick="showMessage(this)">
+                Je veux sortir avec toi ❤️
+            </button>
+
+            <div class="response">
+                Les souvenirs sont parfois les plus belles histoires. ❤️
+            </div>
+
+        </section>
+
+
+        <!-- AJOUTE D'AUTRES PARAGRAPHES EN COPIANT UNE SECTION -->
+
+
+        <footer>
+            Écrit avec des pensées et un peu de cœur.
+            <br><br>
+            <span>❤️</span> DANS MA TÊTE.
+        </footer>
+
+    </div>
+
+
+    <script>
+
+        // AFFICHER LE MESSAGE DU BOUTON
+
+        function showMessage(button) {
+
+            const response = button.nextElementSibling;
+
+            response.classList.toggle("show");
+
+            if (response.classList.contains("show")) {
+                button.textContent = "Je retire mon invitation ❤️";
+            } else {
+                button.textContent = "Je veux sortir avec toi ❤️";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
